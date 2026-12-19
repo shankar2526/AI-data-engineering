@@ -1,0 +1,7 @@
+supplier_id,supplier_name,contact_email,geography_id,rating
+S01,FreshFarms Pvt Ltd,contact@freshfarms.in,1,4.5
+S02,DailyDairy Co ,orders@dailydairy.in,2,4.2
+S03,SnackWorks,SALES@snackworks.in,3,3.9
+S04,BeverageBros,hello@beveragebros.in,4,4.7
+S05,HomeEssentials,supply@homeessentials.in,5,4.0
+S06,GreenGrocers,info@greengrocers.in,6,4.3

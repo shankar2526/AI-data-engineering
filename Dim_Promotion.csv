@@ -1,0 +1,6 @@
+promotion_id,promotion_name,promo_type,discount_pct,start_date,end_date
+PR1,New Year Bonanza,Percentage,15,2025-01-01,2025-01-15
+PR2,Summer Splash,Percentage,10,2025-04-01,2025-04-30
+PR3,Festive Flat Off,Percentage,20,2025-10-15,2025-11-05
+PR4,Weekend Saver,Percentage,8,2025-01-01,2025-12-31
+PR5,Clearance,Percentage,25,2025-06-01,2025-06-20

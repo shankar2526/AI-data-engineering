@@ -1,0 +1,11 @@
+geography_id,city,state,region,country,postal_code
+1,Hyderabad,Telangana,South,India,500001
+2,Bangalore,Karnataka,South,India,560001
+3,Mumbai,Maharashtra,West,India,400001
+4,Delhi,Delhi,North,India,110001
+5,Chennai,Tamil Nadu,South,India,600001
+6,Pune,Maharashtra,West,India,411001
+7,Kolkata,West Bengal,East,India,700001
+8,Ahmedabad,Gujarat,West,India,380001
+9,Jaipur,Rajasthan,North,India,302001
+10,Lucknow,Uttar Pradesh,North,India,226001

@@ -1,0 +1,7 @@
+store_id,store_name,store_type,geography_id,open_date,manager_id
+ST1,CoolBev Hyderabad Central,Supermarket,1,2019-03-01,E001
+ST2,CoolBev Bangalore MG Road,Supermarket,2,2020-06-15,E002
+ST3,CoolBev Mumbai Andheri,Hypermarket,3,2018-11-20,E003
+ST4,CoolBev Delhi CP,Hypermarket,4,2021-01-10,E004
+ST5,CoolBev Chennai T Nagar,Express,5,2022-05-05,E005
+ST6,CoolBev Pune FC Road,Express,6,2023-02-18,E006

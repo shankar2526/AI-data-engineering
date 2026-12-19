@@ -1,0 +1,16 @@
+employee_id,first_name,last_name,email,hire_date,role,store_id,manager_id,salary
+E001,Ananya,Bose,ananya.bose@coolbev.com,2020-07-14,Store Manager,ST1,,55000
+E002,Yash,Patel,yash.patel@coolbev.com,2023-11-21,Store Manager,ST2,,35000
+E003,Diya,Desai,diya.desai@coolbev.com,2023-06-26,Store Manager,ST3,,35000
+E004,Arjun,Gupta,arjun.gupta@coolbev.com,2019-09-15,Store Manager,ST4,,42000
+E005,Rohan,Menon,rohan.menon@coolbev.com,2020-08-08,Store Manager,ST5,,35000
+E006,Kavya,Pillai,kavya.pillai@coolbev.com,2018-01-21,Store Manager,ST6,,62000
+E007,Neha,Sharma,neha.sharma@coolbev.com,2018-04-06,Supervisor,ST1,E001,55000
+E008,Dev,Gupta,dev.gupta@coolbev.com,2024-07-02,Sales Associate,ST2,E002,55000
+E009,Aarav,Desai,aarav.desai@coolbev.com,2020-08-10,Supervisor,ST3,E003,70000
+E010,Karan,Pillai,karan.pillai@coolbev.com,2023-12-16,Sales Associate,ST4,E004,42000
+E011,Reyansh,Gupta,reyansh.gupta@coolbev.com,2018-10-24,Cashier,ST5,E005,70000
+E012,Anika,Patel,anika.patel@coolbev.com,2018-10-16,Sales Associate,ST6,E006,35000
+E013,Sara,Reddy,sara.reddy@coolbev.com,2024-03-03,Cashier,ST1,E001,70000
+E014,Yash,Verma,yash.verma@coolbev.com,2021-02-19,Sales Associate,ST2,E002,62000
+E015,Nikhil,Patel,nikhil.patel@coolbev.com,2022-02-14,Stock Clerk,ST3,E003,48000

@@ -1,0 +1,21 @@
+product_id,product_name,category,sub_category,brand,unit_cost,unit_price,supplier_id
+P001,Cola 500ml,Beverages,Soft Drinks,FizzCo,18,35,S04
+P002,Orange Juice 1L,Beverages,Juices,Tropico,55,95,S04
+P003,Mineral Water 1L,Beverages,Water,AquaPure,8,20,S04
+P004,Potato Chips 150g,Snacks,Chips,CrispKing,22,50,S03
+P005,Choco Cookies 200g ,Snacks,Biscuits,SweetBite,30,65,S03
+P006,Salted Peanuts 100g,Snacks,Nuts,NuttyCo,18,40,S03
+P007,Full Cream Milk 1L,Dairy,Milk,DailyDairy,40,58,S02
+P008,Greek Yogurt 400g,Dairy,Yogurt,DailyDairy,45,80,S02
+P009,Cheese Slices 200g,Dairy,Cheese,DailyDairy,70,120,S02
+P010,Farm Eggs 12pc,Produce,Eggs,FreshFarms,48,75,S01
+P011,Bananas 1kg,Produce,Fruit,FreshFarms,30,55,S01
+P012,Tomatoes 1kg,Produce,Vegetables,GreenGrocers,20,40,S06
+P013,Onions 1kg,Produce,Vegetables,GreenGrocers,18,35,S06
+P014,Dish Soap 500ml,Household,Cleaning,ShineUp,35,70,S05
+P015,Laundry Powder 1kg,Household,Cleaning,ShineUp,90,160,S05
+P016,Paper Towels 6pc,Household,Paper,SoftRoll,55,99,S05
+P017,Shampoo 200ml,Personal Care,Hair,GlowUp,60,130,S05
+P018,Toothpaste 100g,Personal Care,Oral,BrightSmile,28,55,S05
+P019,Hand Wash 250ml,Personal Care,Hygiene,GlowUp,32,68,S05
+P020,Green Tea 25bags,Beverages,Tea,LeafLife,65,140,S04

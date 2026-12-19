@@ -1,0 +1,33 @@
+geography_id,customer_id,first_name,last_name,email,gender,birth_date,segment,,signup_date
+3,C001,Aarav,Iyer,aarav.iyer@mail.com,M,08-04-1982,Regular,,04-12-2022
+1,C002,Diya,Pillai,diya.pillai@mail.com,M,02-07-2002,Regular,,07-02-2022
+9,C003,Vivaan,Verma,  VIVAAN.VERMA@MAIL.COM,M,23-04-2000,Regular,,08-07-2022
+7,C004,Ananya,Chopra,ananya.chopra@mail.com,F,23-03-1965,Premium,,09-06-2022
+7,C005,Kabir,Nair,kabir.nair@mail.com,M,03-02-1986,Regular,,12-02-2022
+9,C006,Ishaan,Shah,ishaan.shah@mail.com,F,15-12-1967,Regular,,13-02-2022
+4,C007,Saanvi,Reddy,saanvi.reddy@mail.com,F,19-06-2004,Regular,,03-12-2022
+4,C008,Arjun,Patel,  ARJUN.PATEL@MAIL.COM,M,28-02-1983,Premium,,13-02-2022
+6,C009,Myra,Joshi,myra.joshi@mail.com,F,12-03-1988,Regular,,22-04-2022
+9,C010,Reyansh,Joshi,reyansh.joshi@mail.com,M,06-11-2003,Regular,,08-12-2022
+9,C011,Anika,Menon,anika.menon@mail.com,F,21-05-1989,Regular,,22-04-2022
+6,C012,Vihaan,Rao,vihaan.rao@mail.com,M,26-01-1979,Premium,,09-07-2022
+4,C013,Aditi,Reddy,aditi.reddy@mail.com,M,11-12-2001,Regular,,16-11-2022
+4,C014,Rohan,Desai,rohan.desai@mail.com,F,05-05-1974,Regular,,18-12-2022
+7,C015,Kavya,Pillai,kavya.pillai@mail.com,F,19-07-2002,Regular,,08-06-2022
+2,C016,Dev,Nair,dev.nair@mail.com,F,28-01-1970,Premium,,21-03-2022
+7,C017,Sara,Menon,sara.menon@mail.com,F,13-02-2003,Regular,,15-10-2022
+2,C018,Veer,Khan,veer.khan@mail.com,F,22-01-2000,Regular,,18-11-2022
+3,C019,Tara,Joshi,tara.joshi@mail.com,F,14-05-1972,Regular,,01-08-2022
+5,C020,Nikhil,Joshi,nikhil.joshi@mail.com,M,28-02-1997,Premium,,17-11-2022
+3,C021,Pooja,Sinha,pooja.sinha@mail.com,M,25-06-1974,Regular,,25-09-2022
+1,C022,Aryan,Khan,aryan.khan@mail.com,M,16-06-2003,Regular,,12-02-2022
+2,C023,Meera,Kulkarni,meera.kulkarni@mail.com,M,19-04-1968,Regular,,24-02-2022
+8,C024,Karan,Malhotra,karan.malhotra@mail.com,M,05-03-1999,Premium,,06-09-2022
+4,C025,Riya,Joshi,riya.joshi@mail.com,F,25-09-1978,Regular,,10-12-2022
+2,C026,Sahil,Desai,sahil.desai@mail.com,F,15-09-1993,Regular,,08-04-2022
+4,C027,Neha,Reddy,neha.reddy@mail.com,F,18-10-1966,Regular,,08-10-2022
+1,C028,Yash,Sharma,yash.sharma@mail.com,M,03-04-1968,Premium,,03-06-2022
+4,C029,Isha,Khan,isha.khan@mail.com,M,16-11-1982,Regular,,05-09-2022
+7,C030,Manav,Das,manav.das@mail.com,F,26-08-1980,Regular,,04-04-2022
+3,C001,Aarav,Iyer,aarav.iyer@mail.com,M,08-04-1982,Regular,,04-12-2022
+7,C005,Kabir,Nair,kabir.nair@mail.com,M,03-02-1986,Regular,,12-02-2022
